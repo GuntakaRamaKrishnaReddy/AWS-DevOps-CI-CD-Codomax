@@ -4,7 +4,7 @@
 
 ![A-World](preview.png)
 
-Check out the live preview of hosted [Website](https://imharshag.github.io/AWS-DevOps-CICD/)
+Check out the live preview of hosted [Website](https://github.com/GuntakaRamaKrishnaReddy/AWS-DevOps-CI-CD/)
 
 ### Resources
 
